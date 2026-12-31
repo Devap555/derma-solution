@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 64" width="405" height="64"><title>Derma Solution</title><defs><linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#007768"/><stop offset="1" stop-color="#11b49a"/></linearGradient></defs>
+  <path fill="url(#ink)" d="M4 4h27C48 4 60 16 60 32S48 60 31 60H4V4Z"/>
+  <path d="M15 44V16h15c10 0 18 7 18 16 0 2-.4 4-1.1 5.8" fill="none" stroke="white" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 24h-6c-7.6 0-8 10 0 10h4c9 0 9.5 13 0 13H23" stroke="white" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  <path fill="#94f5ce" d="M48 0c0 6-3 10-10 11 7 1 10 5 10 11 1-6 4-10 11-11C52 10 49 6 48 0Z"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="39" y="45" letter-spacing="-1.6">
+    <text x="73" y="46" fill="#122724" font-weight="900" textLength="137" lengthAdjust="spacingAndGlyphs">DERMA</text>
+    <text x="218" y="46" fill="#008b7d" font-weight="500" textLength="184" lengthAdjust="spacingAndGlyphs">SOLUTION</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 256">
+  <title>Eustoma Milky Way</title>
+  <g fill="none" stroke="#101747" stroke-width="7" stroke-linecap="round">
+    <path d="M206 114C274 38 258 0 192 28C117 59 14 155 10 210C7 249 81 229 160 161"/>
+    <path d="M188 107C239 31 205 25 151 50C91 83 26 156 27 184C28 219 89 193 136 160"/>
+    <path d="M178 110C217 54 160 72 117 109C58 158 56 207 127 160"/>
+  </g>
+  <path fill="#225b92" d="m174 1 4 9 10 3-10 3-4 9-4-9-10-3 10-3Zm-81 212 4 10 11 4-11 4-4 11-4-11-11-4 11-4Zm-33 16 3 7 9 3-9 3-3 8-3-8-9-3 9-3Z"/>
+  <g font-family="Arial, sans-serif" font-weight="900" transform="skewX(-6)">
+    <text fill="#aa202d" x="248" y="112" font-size="39" textLength="216" lengthAdjust="spacingAndGlyphs">EUSTOMA</text>
+    <text fill="#101747" x="138" y="153" font-size="45" textLength="195" lengthAdjust="spacingAndGlyphs">MILKY</text>
+    <text fill="#12668f" x="340" y="153" font-size="45" textLength="128" lengthAdjust="spacingAndGlyphs">WAY</text>
+  </g>
+</svg>

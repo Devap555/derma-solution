@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 228">
+  <title>Synthokind</title>
+  <defs>
+    <linearGradient id="petal" x2="0.7" y2="1">
+      <stop stop-color="#f49d1b"/><stop offset="1" stop-color="#ae3411"/>
+    </linearGradient>
+  </defs>
+  <path fill="#0e1c3a" d="M248 144v-11c22-24 38-43 48-78h38v40h-43v49Z"/>
+  <g fill="url(#petal)">
+    <circle cx="289" cy="23" r="16"/>
+    <path d="M212 2q44 7 60 40c6 22-4 40-21 71 8-41-43-64-39-111Z"/>
+    <path d="M197 52q47-3 66 32l-15 35c-2-23-23-19-51-20Z"/>
+  </g>
+  <text x="7" y="217" textLength="526" lengthAdjust="spacingAndGlyphs" fill="#453831" font-family="Times New Roman,serif" font-size="84">SYNTHOKIND</text>
+</svg>
